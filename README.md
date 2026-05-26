@@ -50,7 +50,7 @@ npm run dev
 
 ## 🌍 Live Demo
 
-Coming soon...
+https://movie-discovery-app-sigma.vercel.app
 
 ## 📂 Project Structure
 
